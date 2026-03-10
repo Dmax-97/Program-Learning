@@ -1,0 +1,10 @@
+com\elearning\repository\ProgressRepository.class
+com\elearning\model\Progress.class
+com\elearning\App.class
+com\elearning\repository\LessonRepository.class
+com\elearning\model\Quiz.class
+com\elearning\controller\AppController.class
+com\elearning\model\Course.class
+com\elearning\model\Lesson.class
+com\elearning\repository\CourseRepository.class
+com\elearning\repository\QuizRepository.class
